@@ -9,7 +9,7 @@ class HumidityCard extends StatelessWidget {
   Widget build(BuildContext context) {
     return Container(
       height: 160,
-      width: 170,
+      width: 185,
       decoration: BoxDecoration(
         color: AppColors.primaryGreen,
         border: Border.all(color: AppColors.darkGreen, width: 2),

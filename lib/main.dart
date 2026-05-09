@@ -22,11 +22,11 @@ class MyApp extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       title: 'Flutter Demo',
       theme: ThemeData(
-        colorScheme: .fromSeed(seedColor: Colors.greenAccent),
+        colorScheme: ColorScheme.fromSeed(seedColor: Colors.greenAccent),
         textTheme: ThemeData.light().textTheme.apply(
-          bodyColor: const Color(0xFF00A36F),
-          displayColor: const Color(0xFF00A36F),
-        ),
+              bodyColor: const Color(0xFF00A36F),
+              displayColor: const Color(0xFF00A36F),
+            ),
       ),
       home: const MyHomePage(title: 'Evergreen Home'),
     );
@@ -242,7 +242,7 @@ class _MyHomePageState extends State<MyHomePage> {
               ),
               Row(
                 mainAxisAlignment: MainAxisAlignment.center,
-                spacing: 5,
+                spacing: 10,
                 children: [
                   TempCard(temperatureValue: temp),
                   HumidityCard(humidityValue: humidity),

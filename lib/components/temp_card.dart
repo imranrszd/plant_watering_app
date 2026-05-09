@@ -10,7 +10,7 @@ class TempCard extends StatelessWidget {
   Widget build(BuildContext context) {
     return Container(
       height: 160,
-      width: 170,
+      width: 185,
       decoration: BoxDecoration(
         color: temperatureValue < 33
             ? AppColors.primaryGreen
@@ -102,9 +102,8 @@ class TempCard extends StatelessWidget {
                 style: TextStyle(
                   fontSize: 18,
                   fontWeight: FontWeight.w500,
-                  color: temperatureValue < 33
-                      ? AppColors.darkGreen
-                      : Colors.red,
+                  color:
+                      temperatureValue < 33 ? AppColors.darkGreen : Colors.red,
                 ),
               ),
             ),
